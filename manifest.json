@@ -2,7 +2,7 @@
   "name": "ร้านค้า · สรุปยอดขาย",
   "short_name": "สรุปยอดขาย",
   "description": "เว็บแอป POS บันทึกยอดขาย จัดการสต็อก และสรุปกำไร-ขาดทุน เชื่อมต่อ Google Sheets",
-  "start_url": "./Index.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8fafc",
