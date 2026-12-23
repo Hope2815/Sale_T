@@ -536,12 +536,12 @@
        * หากนำไปโฮสต์ภายนอก (GitHub Pages / Netlify / Vercel) ให้ใส่ URL ของ Apps Script Web App ตรงนี้
        * หากเปิดตรงผ่าน Apps Script Web App ให้ปล่อยเป็นค่าว่าง ''
        */
-      const https://script.google.com/macros/s/AKfycbyH4gvKm54FFrBue8hSeuMlFYNcpePFB1jSojxhzqcxXFZ_fWwkqmrUdBY_WgQsJJ4x/exec = '';
+      const EXTERNAL_GAS_API_URL = 'https://script.google.com/macros/s/AKfycbyH4gvKm54FFrBue8hSeuMlFYNcpePFB1jSojxhzqcxXFZ_fWwkqmrUdBY_WgQsJJ4x/exec';
 
       const STORAGE_KEY = 'sales_tracker_multistore_v3';
       const ACTIVE_STORE_KEY = 'sales_tracker_active_store_v3';
       const isGAS = typeof google !== 'undefined' && google.script && google.script.run;
-      const isExternalApi = !isGAS && /^https:\/\//.test(https://script.google.com/macros/s/AKfycbyH4gvKm54FFrBue8hSeuMlFYNcpePFB1jSojxhzqcxXFZ_fWwkqmrUdBY_WgQsJJ4x/exec);
+      const isExternalApi = !isGAS && /^https:\/\//.test(EXTERNAL_GAS_API_URL);
 
       const state = {
         activeTab: 'summary',
@@ -739,7 +739,7 @@
         }
 
         if (isExternalApi) {
-          const res = await fetch(https://script.google.com/macros/s/AKfycbyH4gvKm54FFrBue8hSeuMlFYNcpePFB1jSojxhzqcxXFZ_fWwkqmrUdBY_WgQsJJ4x/exec, {
+          const res = await fetch(EXTERNAL_GAS_API_URL, {
             method: 'POST',
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify({ action, payload: req })
