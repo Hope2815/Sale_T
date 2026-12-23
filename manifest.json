@@ -1,11 +1,27 @@
 {
+  "id": "https://hope2815.github.io/Sale_T/",
   "name": "ร้านค้า · สรุปยอดขาย",
   "short_name": "สรุปยอดขาย",
   "description": "เว็บแอป POS บันทึกยอดขาย จัดการสต็อก และสรุปกำไร-ขาดทุน เชื่อมต่อ Google Sheets",
-  "start_url": "./index.html",
+  "start_url": "https://hope2815.github.io/Sale_T/",
+  "scope": "https://hope2815.github.io/Sale_T/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8fafc",
   "theme_color": "#059669",
-  "lang": "th"
+  "lang": "th",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
